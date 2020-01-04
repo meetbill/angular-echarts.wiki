@@ -1,6 +1,6 @@
 Welcome to the angular-echarts wiki!
 
-数据和配置分离
+数据和配置分离，如下加粗部分已添加 demo
 
 > * **line: 折线图** 
 > * **bar: 柱状图**
