@@ -6,7 +6,7 @@ Welcome to the angular-echarts wiki!
 > * 'bar' 柱状图
 > * 'area'
 > * 'pie' 饼状图
-> * 'donut'
+> * 'donut' 环形图
 > * 'gauge' 仪表盘
 > * 'map'
 > * 'radar' 雷达图
